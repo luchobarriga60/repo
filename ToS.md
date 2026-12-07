@@ -2,7 +2,7 @@
 
 **Effective date:** 2026-12-07  
 **Application:** rclone-backup (personal OAuth client)  
-**Contact:** your-email@example.com
+**Contact:** lucho.barriga@gmail.com
 
 ## Scope
 This OAuth client is for private use by its owner with `rclone`. No public accounts, support, or uptime guarantees are provided.
