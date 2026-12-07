@@ -2,7 +2,7 @@
 
 **Effective date:** 2026-12-07  
 **Application:** rclone-backup (personal OAuth client)  
-**Contact:** your-email@example.com
+**Contact:** lucho.barriga@gmail.com
 
 ## Overview
 This OAuth client is operated solely by its owner to run `rclone` between the owner's own devices and the owner's Google Drive account. It is not offered to the public.
